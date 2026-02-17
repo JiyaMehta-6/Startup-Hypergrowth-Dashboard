@@ -12,7 +12,9 @@ From ingestion to modeling to visualization — everything lives here.
 
 <img width="1187" height="676" alt="Screenshot 2026-02-17 193809" src="https://github.com/user-attachments/assets/f2ddd952-56d5-4ded-a708-dcb884dad3cd" />
 
+
 <img width="1187" height="680" alt="Screenshot 2026-02-17 193855" src="https://github.com/user-attachments/assets/cfc4f7f6-3acd-49e9-a963-b06acf04bbae" />
+
 
 <img width="1189" height="679" alt="Screenshot 2026-02-17 193945" src="https://github.com/user-attachments/assets/c4cf9bc4-0d88-4fc1-9fb3-00cb5d7279be" />
 
@@ -86,3 +88,4 @@ This project bridges raw startup data and strategic insight — turning numbers 
 ---
 
 **Built to explore scale. Built to visualize growth. Built to understand what makes startups explode.**
+
